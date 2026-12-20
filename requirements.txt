@@ -1,0 +1,2 @@
+# The converter uses the Python standard library only.
+# Linux GUI: sudo apt install python3-tk tkdnd
